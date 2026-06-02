@@ -109,7 +109,7 @@ export default function RoadAnimation() {
   return (
     <canvas
       ref={canvasRef}
-      className="absolute inset-0 w-full h-full"
+      className="absolute inset-0 w-full h-full z-0 pointer-events-none"
       aria-hidden="true"
     />
   );
