@@ -180,7 +180,7 @@ export default function Services() {
           </div>
         </div>
 
-        <div className="relative max-w-7xl mx-auto px-4 text-center">
+        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
@@ -203,7 +203,7 @@ export default function Services() {
 
       {/* ============ SERVICE DETAIL SECTIONS ============ */}
       <section ref={sectionContainerRef} className="py-20 md:py-28">
-        <div className="max-w-7xl mx-auto px-4 space-y-24 md:space-y-32">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-20 sm:space-y-24 md:space-y-32">
           {services.map((s, i) => (
             <motion.div
               key={s.title}
@@ -293,12 +293,12 @@ export default function Services() {
 
       {/* ============ CTA SECTION ============ */}
       <section className="py-20 md:py-28">
-        <div className="max-w-7xl mx-auto px-4">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="relative card bg-gradient-to-br from-navy-600 via-navy-700 to-navy-800 text-white p-8 md:p-12 lg:p-16 text-center overflow-hidden"
+            className="relative card bg-gradient-to-br from-navy-600 via-navy-700 to-navy-800 text-white p-6 sm:p-8 md:p-12 lg:p-16 text-center overflow-hidden"
           >
             <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(220,38,38,0.08)_0%,transparent_60%)]" />
             <div className="absolute -top-10 -right-10 w-32 h-32 rounded-full bg-emergency-500/5 blur-2xl" />

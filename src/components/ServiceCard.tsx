@@ -20,7 +20,7 @@ export default function ServiceCard({ icon, title, description, features, href, 
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true }}
       transition={{ duration: 0.5, delay: index * 0.12 }}
-      className={`card p-6 md:p-8 group ${accent ? 'ring-2 ring-emergency-500/20' : ''}`}
+      className={`card p-5 sm:p-6 md:p-8 group ${accent ? 'ring-2 ring-emergency-500/20' : ''}`}
     >
       <div className={`inline-flex items-center justify-center w-12 h-12 rounded-xl mb-5 ${accent ? 'bg-emergency-500 text-white' : 'bg-navy-50 text-navy-600'}`}>
         {icon}

@@ -16,8 +16,8 @@ export default function Header() {
 
   return (
     <header className="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-navy-100 smooth-shadow">
-      <div className="max-w-7xl mx-auto px-4">
-        <div className="flex items-center justify-between h-16 md:h-20">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="flex items-center justify-between h-16 sm:h-20">
           <Link to="/" className="flex items-center gap-2.5 group">
             <div className="bg-emergency-500 text-white p-2 rounded-xl group-hover:bg-emergency-600 transition-colors">
               <Ambulance className="w-6 h-6" />
@@ -66,7 +66,7 @@ export default function Header() {
 
       {open && (
         <div className="lg:hidden border-t border-navy-100 bg-white">
-          <div className="max-w-7xl mx-auto px-4 py-4 space-y-2">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 space-y-2">
             {navLinks.map((l) => (
               <Link
                 key={l.to}

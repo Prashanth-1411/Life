@@ -12,8 +12,8 @@ const footerLinks = [
 export default function Footer() {
   return (
     <footer className="bg-navy-950 text-white">
-      <div className="max-w-7xl mx-auto px-4 py-16">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 sm:gap-10">
           <div className="space-y-4">
             <div className="flex items-center gap-2.5">
               <div className="bg-emergency-500 text-white p-2 rounded-xl">

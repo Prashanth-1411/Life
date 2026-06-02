@@ -259,7 +259,7 @@ export default function Home() {
           </div>
         </div>
 
-        <div className="relative z-[3] max-w-7xl mx-auto px-4 py-28 md:py-40 w-full">
+        <div className="relative z-[3] max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 sm:py-28 md:py-40 w-full">
           <motion.div
             variants={containerVariants}
             initial="hidden"
@@ -354,10 +354,10 @@ export default function Home() {
         ref={statsRef}
         className="relative -mt-16 z-10 pb-8 md:pb-12"
       >
-        <div className="max-w-7xl mx-auto px-4">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="gsap-reveal card grid grid-cols-2 md:grid-cols-4 divide-x divide-y md:divide-y-0 divide-navy-100 overflow-hidden backdrop-blur-sm bg-white/95 shadow-2xl shadow-navy-900/10">
             {stats.map((s, i) => (
-              <div key={s.label} className="text-center p-6 md:p-8">
+              <div key={s.label} className="text-center p-4 sm:p-6 md:p-8">
                 <div className="inline-flex items-center justify-center w-14 h-14 rounded-2xl bg-emergency-500/10 text-emergency-500 mb-4">
                   {s.icon}
                 </div>
@@ -380,12 +380,12 @@ export default function Home() {
 
       {/* ─── SERVICES ─── */}
       <section ref={servicesRef} className="py-20 md:py-28">
-        <div className="max-w-7xl mx-auto px-4">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="text-center mb-14"
+            className="text-center mb-12 sm:mb-14"
           >
             <span className="text-sm font-semibold text-emergency-500 uppercase tracking-widest">
               What We Do
@@ -411,13 +411,13 @@ export default function Home() {
 
       {/* ─── TRUST ─── */}
       <section ref={trustRef} className="py-20 md:py-28 bg-navy-50/60">
-        <div className="max-w-7xl mx-auto px-4">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           {/* Certifications */}
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="text-center mb-14"
+            className="text-center mb-12 sm:mb-14"
           >
             <span className="text-sm font-semibold text-emergency-500 uppercase tracking-widest">
               Our Credentials
@@ -476,10 +476,10 @@ export default function Home() {
 
       {/* ─── FLEET ─── */}
       <section ref={fleetRef} className="py-20 md:py-28">
-        <div className="max-w-7xl mx-auto px-4">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="card bg-navy-600 text-white overflow-hidden">
             <div className="grid md:grid-cols-2">
-              <div className="p-8 md:p-12 lg:p-16">
+              <div className="p-6 sm:p-8 md:p-12 lg:p-16">
                 <motion.div
                   initial={{ opacity: 0, x: -20 }}
                   whileInView={{ opacity: 1, x: 0 }}
@@ -587,7 +587,7 @@ export default function Home() {
           </svg>
         </div>
 
-        <div className="relative max-w-7xl mx-auto px-4 text-center">
+        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}

@@ -478,7 +478,7 @@ export default function Contact() {
     <>
       <section className="relative bg-navy-600 py-20 md:py-28 overflow-hidden">
         <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_bottom_left,rgba(220,38,38,0.08)_0%,transparent_50%)]" />
-        <div className="relative max-w-7xl mx-auto px-4 text-center">
+        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
@@ -517,12 +517,12 @@ export default function Contact() {
       </section>
 
       <section className="py-20 md:py-28">
-        <div className="max-w-7xl mx-auto px-4">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="text-center mb-14"
+            className="text-center mb-12 sm:mb-14"
           >
             <span className="text-sm font-semibold text-emergency-500 uppercase tracking-widest">Contact Information</span>
             <h2 className="section-heading mt-2">How to Reach Us</h2>
@@ -821,7 +821,7 @@ export default function Contact() {
       </section>
 
       <section className="py-16 bg-navy-950 text-white">
-        <div className="max-w-7xl mx-auto px-4 text-center">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}

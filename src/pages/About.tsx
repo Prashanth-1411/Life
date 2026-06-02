@@ -198,7 +198,7 @@ export default function About() {
       <section className="relative bg-navy-600 py-20 md:py-28 overflow-hidden">
         <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_left,rgba(220,38,38,0.1)_0%,transparent_50%),radial-gradient(ellipse_at_bottom_right,rgba(249,115,22,0.06)_0%,transparent_50%)]" />
         <div className="absolute inset-0 opacity-[0.04]" style={{ backgroundImage: 'url("data:image/svg+xml,%3Csvg width=60 height=60 xmlns=%22http://www.w3.org/2000/svg%22%3E%3Cpath d=%22M30 0v60M0 30h60%22 stroke=%22%23fff%22 stroke-width=%220.5%22/%3E%3C/svg%3E")' }} />
-        <div className="relative max-w-7xl mx-auto px-4 text-center">
+        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }}>
             <span className="text-sm font-semibold text-emergency-300 uppercase tracking-widest">Who We Are</span>
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-display font-bold text-white mt-2 mb-4">
@@ -213,8 +213,8 @@ export default function About() {
 
       {/* ── MISSION SECTION ── */}
       <section className="py-20 md:py-28">
-        <div className="max-w-7xl mx-auto px-4">
-          <div className="grid md:grid-cols-2 gap-12 items-center mb-20">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="grid md:grid-cols-2 gap-8 sm:gap-12 items-center mb-16 sm:mb-20">
             <motion.div
               initial={{ opacity: 0, x: -20 }}
               whileInView={{ opacity: 1, x: 0 }}
@@ -292,12 +292,12 @@ export default function About() {
 
       {/* ── TIMELINE ── */}
       <section className="py-20 md:py-28 bg-navy-50/50 overflow-hidden">
-        <div className="max-w-7xl mx-auto px-4">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="text-center mb-16"
+            className="text-center mb-12 sm:mb-16"
           >
             <span className="text-sm font-semibold text-emergency-500 uppercase tracking-widest">Our Journey</span>
             <h2 className="section-heading mt-2">Company Timeline</h2>
@@ -348,12 +348,12 @@ export default function About() {
 
       {/* ── TEAM SECTION ── */}
       <section className="py-20 md:py-28">
-        <div className="max-w-7xl mx-auto px-4">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="text-center mb-14"
+            className="text-center mb-12 sm:mb-14"
           >
             <span className="text-sm font-semibold text-emergency-500 uppercase tracking-widest">Leadership</span>
             <h2 className="section-heading mt-2">Clinical & Operations Team</h2>
@@ -393,12 +393,12 @@ export default function About() {
 
       {/* ── FLEET SHOWCASE ── */}
       <section className="py-20 md:py-28 bg-navy-50/50">
-        <div className="max-w-7xl mx-auto px-4">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="text-center mb-14"
+            className="text-center mb-12 sm:mb-14"
           >
             <span className="text-sm font-semibold text-emergency-500 uppercase tracking-widest">Our Fleet</span>
             <h2 className="section-heading mt-2">Purpose-Built for Every Emergency</h2>
@@ -407,7 +407,7 @@ export default function About() {
             </p>
           </motion.div>
 
-          <div className="grid md:grid-cols-2 gap-6">
+          <div className="grid md:grid-cols-2 gap-4 sm:gap-6">
             {fleet.map((v, i) => (
               <FleetCard key={v.title} {...v} index={i} />
             ))}
@@ -417,12 +417,12 @@ export default function About() {
 
       {/* ── TRAINING & CERTIFICATION ── */}
       <section className="py-20 md:py-28">
-        <div className="max-w-7xl mx-auto px-4">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="text-center mb-14"
+            className="text-center mb-12 sm:mb-14"
           >
             <span className="text-sm font-semibold text-emergency-500 uppercase tracking-widest">Excellence Through Education</span>
             <h2 className="section-heading mt-2">Training & Certification</h2>
@@ -431,7 +431,7 @@ export default function About() {
             </p>
           </motion.div>
 
-          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
             {trainingPrograms.map((p, i) => (
               <motion.div
                 key={p.title}

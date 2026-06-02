@@ -158,7 +158,7 @@ export default function Partnerships() {
       <section className="relative bg-navy-600 py-20 md:py-28 overflow-hidden">
         <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,rgba(220,38,38,0.08)_0%,transparent_50%)]" />
         <div className="absolute inset-0 bg-gradient-to-b from-transparent via-navy-600/50 to-navy-600" />
-        <div className="relative max-w-7xl mx-auto px-4 text-center">
+        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }}>
             <span className="text-sm font-semibold text-emergency-300 uppercase tracking-widest">B2B & Partnerships</span>
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-display font-bold text-white mt-2 mb-4">
@@ -172,12 +172,12 @@ export default function Partnerships() {
       </section>
 
       <section className="py-20 md:py-28">
-        <div className="max-w-7xl mx-auto px-4">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="text-center mb-14"
+            className="text-center mb-12 sm:mb-14"
           >
             <span className="text-sm font-semibold text-emergency-500 uppercase tracking-widest">Who We Partner With</span>
             <h2 className="section-heading mt-2">Target Audience</h2>
@@ -208,12 +208,12 @@ export default function Partnerships() {
       </section>
 
       <section className="py-20 md:py-28 bg-navy-50/50">
-        <div className="max-w-7xl mx-auto px-4">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="text-center mb-14"
+            className="text-center mb-12 sm:mb-14"
           >
             <span className="text-sm font-semibold text-emergency-500 uppercase tracking-widest">Why Partner With Us</span>
             <h2 className="section-heading mt-2">Partnership Benefits</h2>
@@ -604,7 +604,7 @@ export default function Partnerships() {
 
       <section className="py-20 md:py-28 bg-navy-950 text-white relative overflow-hidden">
         <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_bottom_left,rgba(220,38,38,0.06)_0%,transparent_50%)]" />
-        <div className="relative max-w-7xl mx-auto px-4 text-center">
+        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
